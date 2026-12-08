@@ -67,14 +67,10 @@ See the [full report](docs/SaturnVex_SVX-PDU-12V3A-001_Test_Report_EN.pdf) for t
 
 You can alternatively use **Code → Download ZIP** in GitHub to download the repository.
 
-## Where to Buy
-
-For availability, pricing and purchase inquiries, contact **[support@saturnvex.com](mailto:support@saturnvex.com)**.
-
 ## Notes
 
 - The report describes a specific bench setup and its measured results, not a blanket certification claim.
 - The continuous output rating is 3 A; 5 A is a peak rating. For loads that require continuous operation above 3 A, fit an additional passive heatsink to ensure continuous operation without overheating.
 
 ---
-© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com) · support@saturnvex.com
+© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com)
